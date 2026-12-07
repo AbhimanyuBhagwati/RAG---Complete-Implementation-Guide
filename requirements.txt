@@ -1,0 +1,45 @@
+# Core
+python-dotenv==1.0.0
+
+# Pydantic - Pin to v2 and ensure consistency
+pydantic==2.5.3
+pydantic-settings==2.1.0
+pydantic-core==2.14.6
+
+# HTML Processing
+beautifulsoup4==4.12.2
+trafilatura==1.6.0
+lxml==5.1.0
+html5lib==1.1
+
+# Text Processing
+tiktoken==0.6.0
+
+# Embeddings (Local) - UPDATED VERSION
+sentence-transformers>=3.0.0
+torch>=2.0.0
+transformers>=4.36.0
+
+# Vector Store
+chromadb==0.4.22
+
+# Retrieval
+rank-bm25==0.2.2
+
+# LLM
+ollama==0.1.6
+httpx==0.25.2
+
+# API
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+
+# Utilities
+tqdm==4.66.1
+structlog==24.1.0
+pandas==2.1.4
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.0

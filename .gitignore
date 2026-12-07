@@ -1,1 +1,23 @@
+# Data (SEC filings, chunks, vector DB) — large, regenerate with scripts
 data/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# OS
+.DS_Store
